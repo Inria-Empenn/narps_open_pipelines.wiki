@@ -60,7 +60,7 @@ The *softwares* column gives a simplified version of what can be found in the [t
 | O6R6 | :red_circle: | FSL | Yes |  |
 | P5F3 | :red_circle: | FSL | No |  |
 | Q58J | :red_circle: | FSL | No |  |
-| Q6O0 | :orange_circle: | SPM | Yes |  |
+| Q6O0 | :orange_circle: | SPM | Yes | [43](https://github.com/Inria-Empenn/narps_open_pipelines/issues/43),  |
 | R42Q | :red_circle: | FSL, SPM, AFNI, nistats | No |  |
 | R5K7 | :red_circle: | SPM | No |  |
 | R7D1 | :red_circle: | FSL, AFNI | Yes |  |
