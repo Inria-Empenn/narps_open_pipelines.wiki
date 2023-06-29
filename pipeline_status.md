@@ -17,7 +17,7 @@ The *softwares* column gives a simplified version of what can be found in the [t
 | 1KB2 | :orange_circle: | FSL | No | [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
 | 1P0Y | :red_circle: | SPM | No |  |
 | 27SS | :red_circle: | AFNI | No |  |
-| 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |
+| 2T6S | :orange_circle: | SPM | Yes | [43](https://github.com/Inria-Empenn/narps_open_pipelines/issues/43), [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |
 | 2T7P | :red_circle: | Other | No |  |
 | 3C6G | :red_circle: | SPM | No |  |
 | 3PQ2 | :red_circle: | FSL | No |  |
