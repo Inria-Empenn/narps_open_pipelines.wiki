@@ -8,7 +8,7 @@ The *status* column tells whether the work on the pipeline is :
 | --- |:---:| --- | --- | --- |
 | 08MQ | :red_circle: | FSL | No |  |
 | 0C7Q | :red_circle: | FSL, AFNI | Yes |  |
-| 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  |
+| 0ED6 | :orange_circle: | SPM | No | [54](https://github.com/Inria-Empenn/narps_open_pipelines/issues/54), [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  |
 | 0H5E | :orange_circle: | SPM | No | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
 | 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
 | 0JO0 | :orange_circle: | nistats | Yes | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
