@@ -69,7 +69,7 @@ The *status* column tells whether the work on the pipeline is :
 | T54A | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |
 | U26C | :orange_circle: | SPM | Yes | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  |
 | UI76 | :red_circle: | AFNI | Yes |  |
-| UK24 | :red_circle: | SPM | No |  |
+| UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |
 | VG39 | :orange_circle: | SPM | Yes | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59), [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  |
 | X19V | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |
