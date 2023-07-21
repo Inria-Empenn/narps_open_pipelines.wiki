@@ -14,7 +14,7 @@ The *status* column tells whether the work on the pipeline is :
 | 0JO0 | :orange_circle: | nistats | Yes | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
 | 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
 | 1K0E | :orange_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
-| 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
+| 1KB2 | :orange_circle: | FSL | No | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62), [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
 | 1P0Y | :red_circle: | SPM | No |  |
 | 27SS | :red_circle: | AFNI | No |  |
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |
