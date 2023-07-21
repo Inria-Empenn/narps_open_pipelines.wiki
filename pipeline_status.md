@@ -9,11 +9,11 @@ The *status* column tells whether the work on the pipeline is :
 | 08MQ | :red_circle: | FSL | No |  |
 | 0C7Q | :red_circle: | FSL, AFNI | Yes |  |
 | 0ED6 | :orange_circle: | SPM | No | [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55), [54](https://github.com/Inria-Empenn/narps_open_pipelines/issues/54), [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  |
-| 0H5E | :orange_circle: | SPM | No | [56](https://github.com/Inria-Empenn/narps_open_pipelines/issues/56), [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
-| 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
-| 0JO0 | :orange_circle: | nistats | Yes | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
-| 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
-| 1K0E | :orange_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 | [44](https://github.com/Inria-Empenn/narps_open_pipelines/issues/44),  |
+| 0H5E | :orange_circle: | SPM | No | [56](https://github.com/Inria-Empenn/narps_open_pipelines/issues/56),  |
+| 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
+| 0JO0 | :red_circle: | nistats | Yes |  |
+| 16IN | :red_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes |  |
+| 1K0E | :red_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 |  |
 | 1KB2 | :orange_circle: | FSL | No | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62), [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |
 | 1P0Y | :red_circle: | SPM | No |  |
 | 27SS | :red_circle: | AFNI | No |  |
