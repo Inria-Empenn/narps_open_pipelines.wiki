@@ -3,7 +3,7 @@ The *status* column tells whether the work on the pipeline is :
 <br>:red_circle: not started yet
 <br>:orange_circle: in progress
 <br>:green_circle: completed
-<br>The *softwares* column gives a simplified version of what can be found in the [team descriptions](/docs/description.md) under the `general.software` column.
+<br><br>The *softwares used* column gives a simplified version of what can be found in the team descriptions under the `general.software` column.
 | team_id | status | softwares used | fmriprep used ? | related issues | related pull requests |
 | --- |:---:| --- | --- | --- | --- |
 | 6VV2 | :orange_circle: | AFNI | No  | [36](https://github.com/Inria-Empenn/narps_open_pipelines/issues/36),  | [37](https://github.com/Inria-Empenn/narps_open_pipelines/pull/37),  |
