@@ -21,7 +21,7 @@ The *status* column tells whether the work on the pipeline is :
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  |  |
 | C88N | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | J7F9 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
-| Q6O0 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [43](https://github.com/Inria-Empenn/narps_open_pipelines/issues/43),  |  |
+| Q6O0 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [43](https://github.com/Inria-Empenn/narps_open_pipelines/issues/43),  | [68](https://github.com/Inria-Empenn/narps_open_pipelines/pull/68),  |
 | R9K3 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | U26C | :orange_circle: | SPM | Yes |  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  |
