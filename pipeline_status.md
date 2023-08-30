@@ -7,22 +7,22 @@ The *status* column tells whether the work on the pipeline is :
 | team_id | status | softwares used | fmriprep used ? | related issues | related pull requests |
 | --- |:---:| --- | --- | --- | --- |
 | 6VV2 | :orange_circle: | AFNI | No  | [36](https://github.com/Inria-Empenn/narps_open_pipelines/issues/36),  | [37](https://github.com/Inria-Empenn/narps_open_pipelines/pull/37),  |
-| 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  |
-| 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  | [72](https://github.com/Inria-Empenn/narps_open_pipelines/pull/72),  |
-| 4TQ6 | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  |
-| T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  |
+| 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [72](https://github.com/Inria-Empenn/narps_open_pipelines/pull/72),  |
+| 4TQ6 | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [77](https://github.com/Inria-Empenn/narps_open_pipelines/pull/77),  |
 | X19V | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  | [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55),  |
-| 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  |
+| 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | 98BT | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  | [75](https://github.com/Inria-Empenn/narps_open_pipelines/pull/75),  |
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  |  |
 | C88N | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
-| J7F9 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | Q6O0 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [43](https://github.com/Inria-Empenn/narps_open_pipelines/issues/43),  | [68](https://github.com/Inria-Empenn/narps_open_pipelines/pull/68),  |
-| R9K3 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| R9K3 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  |
 | U26C | :orange_circle: | SPM | Yes |  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  |
 | 27SS | :red_circle: | AFNI | No |  |  |
