@@ -20,10 +20,9 @@ The *status* column tells whether the work on the pipeline is :
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  | [75](https://github.com/Inria-Empenn/narps_open_pipelines/pull/75),  |
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  |  |
 | C88N | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
-| J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [80](https://github.com/Inria-Empenn/narps_open_pipelines/pull/80),  |
 | Q6O0 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [43](https://github.com/Inria-Empenn/narps_open_pipelines/issues/43),  | [68](https://github.com/Inria-Empenn/narps_open_pipelines/pull/68),  |
 | R9K3 | :orange_circle: | SPM | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  |
-| U26C | :orange_circle: | SPM | Yes |  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  |
 | 27SS | :red_circle: | AFNI | No |  |  |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  |
@@ -69,6 +68,7 @@ The *status* column tells whether the work on the pipeline is :
 | DC61 | :red_circle: | SPM | Yes |  |  |
 | E3B6 | :red_circle: | SPM | Yes |  |  |
 | L7J7 | :red_circle: | SPM | Yes |  |  |
+| U26C | :red_circle: | SPM | Yes |  |  |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  |
 | 16IN | :red_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes |  |  |
