@@ -6,7 +6,6 @@ The *status* column tells whether the work on the pipeline is :
 <br><br>The *softwares used* column gives a simplified version of what can be found in the team descriptions under the `general.software` column.
 | team_id | status | softwares used | fmriprep used ? | related issues | related pull requests |
 | --- |:---:| --- | --- | --- | --- |
-| 2T6S | :green_circle: | SPM | Yes |  |  |
 | 1KB2 | :orange_circle: | FSL | No |  |  |
 | 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71),  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  |
 | 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  |
@@ -19,9 +18,10 @@ The *status* column tells whether the work on the pipeline is :
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  |
 | 98BT | :orange_circle: | SPM | No |  |  |
 | V55J | :orange_circle: | SPM | No |  |  |
+| 2T6S | :orange_circle: | SPM | Yes | [107](https://github.com/Inria-Empenn/narps_open_pipelines/issues/107),  |  |
 | C88N | :orange_circle: | SPM | Yes |  |  |
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79),  | [80](https://github.com/Inria-Empenn/narps_open_pipelines/pull/80),  |
-| Q6O0 | :orange_circle: | SPM | Yes |  | [68](https://github.com/Inria-Empenn/narps_open_pipelines/pull/68),  |
+| Q6O0 | :orange_circle: | SPM | Yes |  |  |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  |
 | 27SS | :red_circle: | AFNI | No |  |  |
 | 6VV2 | :red_circle: | AFNI | No  |  |  |
