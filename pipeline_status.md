@@ -7,23 +7,21 @@ The *status* column tells whether the work on the pipeline is :
 | team_id | status | softwares used | fmriprep used ? | related issues | related pull requests |
 | --- |:---:| --- | --- | --- | --- |
 | 2T6S | :green_circle: | SPM | Yes |  |  |
-| 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  |
+| 1KB2 | :orange_circle: | FSL | No |  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  |
 | 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71),  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  |
 | 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  |
 | 4TQ6 | :orange_circle: | FSL | Yes |  |  |
-| B5I6 | :orange_circle: | FSL | Yes | [95](https://github.com/Inria-Empenn/narps_open_pipelines/issues/95),  |  |
+| B5I6 | :orange_circle: | FSL | Yes | [95](https://github.com/Inria-Empenn/narps_open_pipelines/issues/95),  | [102](https://github.com/Inria-Empenn/narps_open_pipelines/pull/102),  |
 | O6R6 | :orange_circle: | FSL | Yes | [97](https://github.com/Inria-Empenn/narps_open_pipelines/issues/97),  |  |
 | T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76),  | [77](https://github.com/Inria-Empenn/narps_open_pipelines/pull/77),  |
 | X19V | :orange_circle: | FSL | Yes |  | [93](https://github.com/Inria-Empenn/narps_open_pipelines/pull/93),  |
 | 0I4U | :orange_circle: | SPM | No |  |  |
 | 98BT | :orange_circle: | SPM | No |  |  |
-| UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  |
 | V55J | :orange_circle: | SPM | No |  |  |
 | C88N | :orange_circle: | SPM | Yes |  |  |
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79),  | [80](https://github.com/Inria-Empenn/narps_open_pipelines/pull/80),  |
 | Q6O0 | :orange_circle: | SPM | Yes |  | [68](https://github.com/Inria-Empenn/narps_open_pipelines/pull/68),  |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  |
-| VG39 | :orange_circle: | SPM | Yes |  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  |
 | 27SS | :red_circle: | AFNI | No |  |  |
 | 6VV2 | :red_circle: | AFNI | No  |  |  |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  |
@@ -62,6 +60,7 @@ The *status* column tells whether the work on the pipeline is :
 | L1A8 | :red_circle: | SPM | No |  |  |
 | L3V8 | :red_circle: | SPM | No |  |  |
 | R5K7 | :red_circle: | SPM | No |  |  |
+| UK24 | :red_circle: | SPM | No |  |  |
 | 3TR7 | :red_circle: | SPM | Yes |  |  |
 | 5G9K | :red_circle: | SPM | Yes |  |  |
 | 9T8E | :red_circle: | SPM | Yes |  |  |
@@ -69,6 +68,7 @@ The *status* column tells whether the work on the pipeline is :
 | E3B6 | :red_circle: | SPM | Yes |  |  |
 | L7J7 | :red_circle: | SPM | Yes |  |  |
 | U26C | :red_circle: | SPM | Yes |  |  |
+| VG39 | :red_circle: | SPM | Yes |  |  |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  |
 | 16IN | :red_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes |  |  |
