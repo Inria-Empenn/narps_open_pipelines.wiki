@@ -23,7 +23,7 @@ The *status* column tells whether the work on the pipeline is :
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79),  | [80](https://github.com/Inria-Empenn/narps_open_pipelines/pull/80),  |
 | Q6O0 | :orange_circle: | SPM | Yes |  | [68](https://github.com/Inria-Empenn/narps_open_pipelines/pull/68),  |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  |
-| VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  |
+| VG39 | :orange_circle: | SPM | Yes |  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  |
 | 27SS | :red_circle: | AFNI | No |  |  |
 | 6VV2 | :red_circle: | AFNI | No  |  |  |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  |
