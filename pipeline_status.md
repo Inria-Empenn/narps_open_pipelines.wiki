@@ -15,7 +15,6 @@ The *status* column tells whether the work on the pipeline is :
 | O6R6 | :orange_circle: | FSL | Yes | [97](https://github.com/Inria-Empenn/narps_open_pipelines/issues/97),  |  |
 | T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76),  | [77](https://github.com/Inria-Empenn/narps_open_pipelines/pull/77),  |
 | X19V | :orange_circle: | FSL | Yes |  |  |
-| 0ED6 | :orange_circle: | SPM | No |  | [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55),  |
 | 0I4U | :orange_circle: | SPM | No |  |  |
 | 98BT | :orange_circle: | SPM | No |  |  |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  |
@@ -54,6 +53,7 @@ The *status* column tells whether the work on the pipeline is :
 | R42Q | :red_circle: | FSL, SPM, AFNI, nistats | No |  |  |
 | AO86 | :red_circle: | FSL, nistats | Yes |  |  |
 | 2T7P | :red_circle: | Other | No |  |  |
+| 0ED6 | :red_circle: | SPM | No |  |  |
 | 0H5E | :red_circle: | SPM | No |  |  |
 | 1P0Y | :red_circle: | SPM | No |  |  |
 | 3C6G | :red_circle: | SPM | No |  |  |
