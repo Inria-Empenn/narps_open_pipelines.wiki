@@ -7,7 +7,7 @@ The *status* column tells whether the work on the pipeline is :
 | team_id | status | softwares used | fmriprep used ? | related issues | related pull requests |
 | --- |:---:| --- | --- | --- | --- |
 | 1KB2 | :orange_circle: | FSL | No |  |  |
-| 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71),  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  |
+| 43FJ | :orange_circle: | FSL | No |  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  |
 | 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  |
 | 4TQ6 | :orange_circle: | FSL | Yes |  |  |
 | B5I6 | :orange_circle: | FSL | Yes | [95](https://github.com/Inria-Empenn/narps_open_pipelines/issues/95),  | [102](https://github.com/Inria-Empenn/narps_open_pipelines/pull/102),  |
