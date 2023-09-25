@@ -12,7 +12,7 @@ The *status* column tells whether the work on the pipeline is :
 | 4TQ6 | :orange_circle: | FSL | Yes |  |  |
 | B5I6 | :orange_circle: | FSL | Yes | [95](https://github.com/Inria-Empenn/narps_open_pipelines/issues/95),  | [102](https://github.com/Inria-Empenn/narps_open_pipelines/pull/102),  |
 | O6R6 | :orange_circle: | FSL | Yes | [97](https://github.com/Inria-Empenn/narps_open_pipelines/issues/97),  |  |
-| T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76),  | [77](https://github.com/Inria-Empenn/narps_open_pipelines/pull/77),  |
+| T54A | :orange_circle: | FSL | Yes |  | [77](https://github.com/Inria-Empenn/narps_open_pipelines/pull/77),  |
 | X19V | :orange_circle: | FSL | Yes |  | [93](https://github.com/Inria-Empenn/narps_open_pipelines/pull/93),  |
 | 0I4U | :orange_circle: | SPM | No |  |  |
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  |
