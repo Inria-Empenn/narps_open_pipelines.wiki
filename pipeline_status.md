@@ -19,12 +19,12 @@ The *status* column tells whether the work on the pipeline is :
 | 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  | [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55),  |
 | 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  |
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  |
-| 98BT | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | 2T6S | :orange_circle: | SPM | Yes | [107](https://github.com/Inria-Empenn/narps_open_pipelines/issues/107), [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |  |
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  |  |
-| C88N | :orange_circle: | SPM | Yes | [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| C88N | :orange_circle: | SPM | Yes | [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [116](https://github.com/Inria-Empenn/narps_open_pipelines/pull/116),  |
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [80](https://github.com/Inria-Empenn/narps_open_pipelines/pull/80),  |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  |
 | U26C | :orange_circle: | SPM | Yes |  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  |
