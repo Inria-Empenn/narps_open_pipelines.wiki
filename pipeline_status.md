@@ -8,6 +8,7 @@ The *status* column tells whether the work on the pipeline is :
 | --- |:---:| --- | --- | --- | --- |
 | Q6O0 | :green_circle: | SPM | Yes |  |  |
 | 6VV2 | :orange_circle: | AFNI | No  | [36](https://github.com/Inria-Empenn/narps_open_pipelines/issues/36),  | [37](https://github.com/Inria-Empenn/narps_open_pipelines/pull/37),  |
+| 08MQ | :orange_circle: | FSL | No | [120](https://github.com/Inria-Empenn/narps_open_pipelines/issues/120),  |  |
 | 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  |
 | 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  |
 | 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  |
@@ -19,7 +20,7 @@ The *status* column tells whether the work on the pipeline is :
 | 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  | [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55),  |
 | 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  |
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  |
-| 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
+| 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [119](https://github.com/Inria-Empenn/narps_open_pipelines/pull/119),  |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  |
 | 2T6S | :orange_circle: | SPM | Yes | [107](https://github.com/Inria-Empenn/narps_open_pipelines/issues/107), [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |  |
@@ -36,7 +37,6 @@ The *status* column tells whether the work on the pipeline is :
 | O03M | :red_circle: | AFNI | Yes |  |  |
 | UI76 | :red_circle: | AFNI | Yes |  |  |
 | E6R3 | :red_circle: | AFNI, other | Yes |  |  |
-| 08MQ | :red_circle: | FSL | No |  |  |
 | 3PQ2 | :red_circle: | FSL | No |  |  |
 | 9Q6R | :red_circle: | FSL | No |  |  |
 | C22U | :red_circle: | FSL | No |  |  |
