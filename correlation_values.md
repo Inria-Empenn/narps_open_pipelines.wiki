@@ -21,3 +21,19 @@
 | 2T6S | 108 | success | [0.98, 0.97, 0.98, 0.97, 0.98, 0.97, 0.98, 0.97, 0.97] |
 
 ## C88N
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| C88N | 108 | failure | [0.91, 0.91, 0.91, 0.91, 0.92, 0.86, 0.92, 0.86, 0.98] |
+
+## J7F9
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| J7F9 | 108 | failure | [0.91, 0.95, 0.91, 0.95, 0.98, 0.90, 0.98, 0.90, 0.95] |
+
+## 08MQ
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| J7F9 | 40 | failure | [0.55, 0.51, 0.55, 0.51, 0.63, 0.36, 0.63, 0.36, 0.04] |
