@@ -19,8 +19,8 @@ The *status* column tells whether the work on the pipeline is :
 | 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 43FJ | :orange_circle: | FSL | No | [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 51PW | :orange_circle: | FSL | Yas | [133](https://github.com/Inria-Empenn/narps_open_pipelines/issues/133),  | [134](https://github.com/Inria-Empenn/narps_open_pipelines/pull/134),  | No | :star::star::star::black_small_square:<br /> |
-| 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  | Yes | :star::star::star::black_small_square:<br /> |
-| 4TQ6 | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  | Yes | :star::star::star::black_small_square:<br /> |
+| 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  | No | :star::star::star::black_small_square:<br /> |
+| 4TQ6 | :orange_circle: | FSL | Yes | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  | No | :star::star::star::black_small_square:<br /> |
 | B5I6 | :orange_circle: | FSL | Yes | [95](https://github.com/Inria-Empenn/narps_open_pipelines/issues/95),  | [102](https://github.com/Inria-Empenn/narps_open_pipelines/pull/102),  | No | :star::star::star::black_small_square:<br /> |
 | O6R6 | :orange_circle: | FSL | Yes | [97](https://github.com/Inria-Empenn/narps_open_pipelines/issues/97),  |  | No | :star::star::star::black_small_square:<br /> |
 | T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76),  | [77](https://github.com/Inria-Empenn/narps_open_pipelines/pull/77),  | No | :star::star::star::black_small_square:<br /> |
@@ -28,16 +28,17 @@ The *status* column tells whether the work on the pipeline is :
 | 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  | [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 0I4U | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53), [3](https://github.com/Inria-Empenn/narps_open_pipelines/issues/3),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  | No | :star::star::black_small_square::black_small_square:<br /> |
-| 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [119](https://github.com/Inria-Empenn/narps_open_pipelines/pull/119),  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [119](https://github.com/Inria-Empenn/narps_open_pipelines/pull/119),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |  | No | :star::star::star::black_small_square:<br /> |
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  |  | No | :star::star::star::black_small_square:<br /> |
 | C88N | :orange_circle: | SPM | Yes | [135](https://github.com/Inria-Empenn/narps_open_pipelines/issues/135), [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115),  |  | No | :star::star::star::black_small_square:<br /> |
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79),  |  | No | :star::star::star::black_small_square:<br /> |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  | No | :star::star::star::black_small_square:<br /> |
-| U26C | :orange_circle: | SPM | Yes | [132](https://github.com/Inria-Empenn/narps_open_pipelines/issues/132),  | [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  | No | :star::star::star::star:<br />Link to shared analysis code : https://github.com/gladomat/narps |
+| U26C | :orange_circle: | SPM | Yes | [132](https://github.com/Inria-Empenn/narps_open_pipelines/issues/132),  | [142](https://github.com/Inria-Empenn/narps_open_pipelines/pull/142), [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  | No | :star::star::star::star:<br />Link to shared analysis code : https://github.com/gladomat/narps |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  | Yes | :star::star::star::black_small_square:<br /> |
+| 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [143](https://github.com/Inria-Empenn/narps_open_pipelines/issues/143),  |  | Yes | :star::star::black_small_square::black_small_square:<br />Multiple software dependencies : matlab + SPM + FSL + R + TExPosition + neuroim. Link to shared analysis code : https://github.com/jennyrieck/NARPS |
 | 27SS | :red_circle: | AFNI | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 80GC | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
@@ -50,35 +51,34 @@ The *status* column tells whether the work on the pipeline is :
 | C22U | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Custom Matlab script for white matter PCA confounds |
 | I52Y | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | L9G5 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| P5F3 | :red_circle: | FSL | No |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
-| Q58J | :red_circle: | FSL | No |  |  | Yes | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/amrka/NARPS_Q58J |
+| P5F3 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
+| Q58J | :red_circle: | FSL | No |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/amrka/NARPS_Q58J |
 | XU70 | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Uses custom software : FSL + 4drealign |
 | 50GV | :red_circle: | FSL | Yes |  |  | No | :star::star::star::black_small_square:<br />Uses custom software (Denoiser) |
 | O21U | :red_circle: | FSL | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | B23O | :red_circle: | FSL | Yes  |  |  | No | :star::star::star::black_small_square:<br /> |
-| 0C7Q | :red_circle: | FSL, AFNI | Yes |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
-| I07H | :red_circle: | FSL, AFNI | Yes |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| 0C7Q | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
+| I07H | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R7D1 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/IMTAltiStudiLucca/NARPS_R7D1 |
 | X1Y5 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | X1Z4 | :red_circle: | FSL, HCP Workbench | No |  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : FSL + fmriprep + ciftify + HCP workbench + Freesurfer + ANTs |
 | R42Q | :red_circle: | FSL, SPM, AFNI, nistats | No |  |  | No | :star::star::black_small_square::black_small_square:<br />Uses fMRIflows, a custom software based on NiPype. Code available here : https://github.com/ilkayisik/narps_R42Q |
 | AO86 | :red_circle: | FSL, nistats | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| 2T7P | :red_circle: | Other | No |  |  | Yes | :star::star::black_small_square::black_small_square:<br />Link to shared analysis code : https://osf.io/3b57r |
-| 0H5E | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| 2T7P | :red_circle: | Other | No |  |  | No | :star::star::black_small_square::black_small_square:<br />Link to shared analysis code : https://osf.io/3b57r |
+| 0H5E | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 1P0Y | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| 6FH5 | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| 6FH5 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 94GU | :red_circle: | SPM | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : SPM + ART + TAPAS + Matlab. |
 | L1A8 | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
-| L3V8 | :red_circle: | SPM | No |  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| L3V8 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R5K7 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 3TR7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | 5G9K | :red_circle: | SPM | Yes |  |  | Yes | :star::star::star::black_small_square:<br /> |
 | DC61 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
-| E3B6 | :red_circle: | SPM | Yes |  |  | Yes | :star::star::star::star:<br />Link to shared analysis code : doi.org/10.5281/zenodo.3518407 |
+| E3B6 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::star:<br />Link to shared analysis code : doi.org/10.5281/zenodo.3518407 |
 | L7J7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
-| 16IN | :red_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes |  |  | Yes | :star::star::black_small_square::black_small_square:<br />Multiple software dependencies : matlab + SPM + FSL + R + TExPosition + neuroim. Link to shared analysis code : https://github.com/jennyrieck/NARPS |
 | 9U7M | :red_circle: | nistats | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 0JO0 | :red_circle: | nistats | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | SM54 | :red_circle: | nistats | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
