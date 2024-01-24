@@ -39,6 +39,7 @@ The *status* column tells whether the work on the pipeline is :
 | U26C | :orange_circle: | SPM | Yes | [132](https://github.com/Inria-Empenn/narps_open_pipelines/issues/132),  | [142](https://github.com/Inria-Empenn/narps_open_pipelines/pull/142), [21](https://github.com/Inria-Empenn/narps_open_pipelines/pull/21),  | No | :star::star::star::star:<br />Link to shared analysis code : https://github.com/gladomat/narps |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  | Yes | :star::star::star::black_small_square:<br /> |
 | 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [143](https://github.com/Inria-Empenn/narps_open_pipelines/issues/143),  |  | Yes | :star::star::black_small_square::black_small_square:<br />Multiple software dependencies : matlab + SPM + FSL + R + TExPosition + neuroim. Link to shared analysis code : https://github.com/jennyrieck/NARPS |
+| 1K0E | :orange_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 | [144](https://github.com/Inria-Empenn/narps_open_pipelines/issues/144),  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | 27SS | :red_circle: | AFNI | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 80GC | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
@@ -82,5 +83,4 @@ The *status* column tells whether the work on the pipeline is :
 | 9U7M | :red_circle: | nistats | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 0JO0 | :red_circle: | nistats | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | SM54 | :red_circle: | nistats | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
-| 1K0E | :red_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 |  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br /> |
 
