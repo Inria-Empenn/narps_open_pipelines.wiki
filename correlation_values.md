@@ -44,3 +44,9 @@
 | Team | Number of subjects | Test status | Correlation values |
 | -------- | ------- | ------- | ------- |
 | T54A | 108 | failure | [0.83, 0.72, 0.83, 0.72, 0.70, 0.70, 0.70, 0.70, -0.01] |
+
+## U26C
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| U26C | 20 subjects | failure | [0.67, 0.61, 0.67, 0.61, -0.53, -0.49, 0.53, 0.49, 0.4] |
