@@ -50,3 +50,9 @@
 | Team | Number of subjects | Test status | Correlation values |
 | -------- | ------- | ------- | ------- |
 | U26C | 20 subjects | failure | [0.67, 0.61, 0.67, 0.61, -0.53, -0.49, 0.53, 0.49, 0.4] |
+
+## X19V
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| X19V | 40 subjects | failure | [0.77, 0.66, 0.77, 0.66, 0.71, 0.54, 0.71, 0.54, -0.17] |
