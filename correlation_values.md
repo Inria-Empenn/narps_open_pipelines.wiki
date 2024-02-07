@@ -55,4 +55,5 @@
 
 | Team | Number of subjects | Test status | Correlation values |
 | -------- | ------- | ------- | ------- |
+| X19V | 20 subjects | failure | [0.64, 0.47, 0.64, 0.47, 0.53, 0.42, 0.53, 0.42, 0.1] |
 | X19V | 40 subjects | failure | [0.77, 0.66, 0.77, 0.66, 0.71, 0.54, 0.71, 0.54, -0.17] |
