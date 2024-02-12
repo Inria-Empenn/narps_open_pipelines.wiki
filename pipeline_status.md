@@ -40,6 +40,7 @@ The *status* column tells whether the work on the pipeline is :
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  |  | No | :star::star::star::black_small_square:<br /> |
 | C88N | :orange_circle: | SPM | Yes | [135](https://github.com/Inria-Empenn/narps_open_pipelines/issues/135), [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115),  |  | No | :star::star::star::black_small_square:<br /> |
 | DC61 | :orange_circle: | SPM | Yes | [157](https://github.com/Inria-Empenn/narps_open_pipelines/issues/157),  |  | No | :star::star::star::black_small_square:<br /> |
+| E3B6 | :orange_circle: | SPM | Yes | [158](https://github.com/Inria-Empenn/narps_open_pipelines/issues/158),  |  | No | :star::star::star::star:<br />Link to shared analysis code : doi.org/10.5281/zenodo.3518407 |
 | J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79),  |  | No | :star::star::star::black_small_square:<br /> |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  | No | :star::star::star::black_small_square:<br /> |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  | Yes | :star::star::star::black_small_square:<br /> |
@@ -76,7 +77,6 @@ The *status* column tells whether the work on the pipeline is :
 | L3V8 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R5K7 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 3TR7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
-| E3B6 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::star:<br />Link to shared analysis code : doi.org/10.5281/zenodo.3518407 |
 | L7J7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
