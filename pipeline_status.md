@@ -13,6 +13,7 @@ The *status* column tells whether the work on the pipeline is :
 
 | team_id | status | main software | fmriprep used ? | related issues | related pull requests | excluded from NARPS analysis | reproducibility |
 | --- |:---:| --- | --- | --- | --- | --- | --- |
+| J7F9 | :green_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | Q6O0 | :green_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | U26C | :green_circle: | SPM | Yes |  |  | No | :star::star::star::star:<br />Link to shared analysis code : https://github.com/gladomat/narps |
 | 27SS | :orange_circle: | AFNI | No | [156](https://github.com/Inria-Empenn/narps_open_pipelines/issues/156),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
@@ -33,7 +34,7 @@ The *status* column tells whether the work on the pipeline is :
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [119](https://github.com/Inria-Empenn/narps_open_pipelines/pull/119),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | L1A8 | :orange_circle: | SPM | No | [146](https://github.com/Inria-Empenn/narps_open_pipelines/issues/146),  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
-| UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
+| UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  | [161](https://github.com/Inria-Empenn/narps_open_pipelines/pull/161),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |  | No | :star::star::star::black_small_square:<br /> |
 | 3TR7 | :orange_circle: | SPM | Yes | [159](https://github.com/Inria-Empenn/narps_open_pipelines/issues/159),  |  | No | :star::star::star::black_small_square:<br /> |
@@ -42,7 +43,6 @@ The *status* column tells whether the work on the pipeline is :
 | C88N | :orange_circle: | SPM | Yes | [135](https://github.com/Inria-Empenn/narps_open_pipelines/issues/135), [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115),  |  | No | :star::star::star::black_small_square:<br /> |
 | DC61 | :orange_circle: | SPM | Yes | [157](https://github.com/Inria-Empenn/narps_open_pipelines/issues/157),  |  | No | :star::star::star::black_small_square:<br /> |
 | E3B6 | :orange_circle: | SPM | Yes | [158](https://github.com/Inria-Empenn/narps_open_pipelines/issues/158),  | [160](https://github.com/Inria-Empenn/narps_open_pipelines/pull/160),  | No | :star::star::star::star:<br />Link to shared analysis code : doi.org/10.5281/zenodo.3518407 |
-| J7F9 | :orange_circle: | SPM | Yes | [79](https://github.com/Inria-Empenn/narps_open_pipelines/issues/79),  |  | No | :star::star::star::black_small_square:<br /> |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  | No | :star::star::star::black_small_square:<br /> |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  | Yes | :star::star::star::black_small_square:<br /> |
 | 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [143](https://github.com/Inria-Empenn/narps_open_pipelines/issues/143),  |  | Yes | :star::star::black_small_square::black_small_square:<br />Multiple software dependencies : matlab + SPM + FSL + R + TExPosition + neuroim. Link to shared analysis code : https://github.com/jennyrieck/NARPS |
