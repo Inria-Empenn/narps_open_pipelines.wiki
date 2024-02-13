@@ -34,6 +34,7 @@ The *status* column tells whether the work on the pipeline is :
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [119](https://github.com/Inria-Empenn/narps_open_pipelines/pull/119),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | L1A8 | :orange_circle: | SPM | No | [146](https://github.com/Inria-Empenn/narps_open_pipelines/issues/146),  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| R5K7 | :orange_circle: | SPM | No | [168](https://github.com/Inria-Empenn/narps_open_pipelines/issues/168),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  | [161](https://github.com/Inria-Empenn/narps_open_pipelines/pull/161),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  |  | No | :star::star::star::black_small_square:<br /> |
@@ -77,7 +78,6 @@ The *status* column tells whether the work on the pipeline is :
 | 6FH5 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 94GU | :red_circle: | SPM | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : SPM + ART + TAPAS + Matlab. |
 | L3V8 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| R5K7 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | 9U7M | :red_circle: | nistats | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
