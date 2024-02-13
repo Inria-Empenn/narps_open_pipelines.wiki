@@ -43,6 +43,7 @@ The *status* column tells whether the work on the pipeline is :
 | C88N | :orange_circle: | SPM | Yes | [135](https://github.com/Inria-Empenn/narps_open_pipelines/issues/135), [115](https://github.com/Inria-Empenn/narps_open_pipelines/issues/115),  |  | No | :star::star::star::black_small_square:<br /> |
 | DC61 | :orange_circle: | SPM | Yes | [157](https://github.com/Inria-Empenn/narps_open_pipelines/issues/157),  |  | No | :star::star::star::black_small_square:<br /> |
 | E3B6 | :orange_circle: | SPM | Yes | [158](https://github.com/Inria-Empenn/narps_open_pipelines/issues/158),  | [160](https://github.com/Inria-Empenn/narps_open_pipelines/pull/160),  | No | :star::star::star::star:<br />Link to shared analysis code : doi.org/10.5281/zenodo.3518407 |
+| L7J7 | :orange_circle: | SPM | Yes | [166](https://github.com/Inria-Empenn/narps_open_pipelines/issues/166),  |  | No | :star::star::star::black_small_square:<br /> |
 | R9K3 | :orange_circle: | SPM | Yes | [98](https://github.com/Inria-Empenn/narps_open_pipelines/issues/98), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [78](https://github.com/Inria-Empenn/narps_open_pipelines/pull/78),  | No | :star::star::star::black_small_square:<br /> |
 | VG39 | :orange_circle: | SPM | Yes | [57](https://github.com/Inria-Empenn/narps_open_pipelines/issues/57),  | [59](https://github.com/Inria-Empenn/narps_open_pipelines/pull/59),  | Yes | :star::star::star::black_small_square:<br /> |
 | 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [143](https://github.com/Inria-Empenn/narps_open_pipelines/issues/143),  |  | Yes | :star::star::black_small_square::black_small_square:<br />Multiple software dependencies : matlab + SPM + FSL + R + TExPosition + neuroim. Link to shared analysis code : https://github.com/jennyrieck/NARPS |
@@ -77,7 +78,6 @@ The *status* column tells whether the work on the pipeline is :
 | 94GU | :red_circle: | SPM | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : SPM + ART + TAPAS + Matlab. |
 | L3V8 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R5K7 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| L7J7 | :red_circle: | SPM | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | 9U7M | :red_circle: | nistats | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
