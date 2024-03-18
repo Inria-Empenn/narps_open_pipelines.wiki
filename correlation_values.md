@@ -39,6 +39,22 @@
 | Q6O0 | 80 | success | [0.94, 0.94, 0.94, 0.94, 0.96, 0.85, 0.96, 0.85, 0.90] |
 | Q6O0 | 108 | success | [0.98, 0.96, 0.98, 0.96, 0.98, 0.93, 0.98, 0.93, 0.96] |
 
+## R9K3
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| R9K3 | 20 | success | [0.60, 0.38, 0.60, 0.38, 0.50, 0.42, 0.50, 0.42, 0.37] |
+| R9K3 | 40 | failure | [0.76, 0.66, 0.76, 0.66, 0.76, 0.57, 0.76, 0.57, 0.65] |
+| R9K3 | 60 | failure | [0.83, 0.77, 0.83, 0.77, 0.85, 0.68, 0.85, 0.68, 0.77] |
+| R9K3 | 80 | failure | [0.87, 0.81, 0.87, 0.81, 0.88, 0.71, 0.88, 0.71, 0.79] |
+| R9K3 | 108 | failure | [0.91, 0.88, 0.91, 0.88, 0.92, 0.82, 0.92, 0.82, 0.89] |
+
+Tested with 102 subject (6 subject excluded by the team)
+
+| Team | Number of subjects | Correlation values |
+| -------- | ------- | ------- |
+| R9K3 | 102 | [0.92, 0.93, 0.92, 0.93, 0.92, 0.89, 0.92, 0.89, 0.92] |
+
 ## T54A
 
 | Team | Number of subjects | Test status | Correlation values |
