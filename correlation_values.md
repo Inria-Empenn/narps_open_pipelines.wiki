@@ -17,6 +17,14 @@
 | 2T6S | 80 | success | [0.92, 0.93, 0.92, 0.93, 0.95, 0.92, 0.95, 0.92, 0.91] |
 | 2T6S | 108 | success | [0.98, 0.97, 0.98, 0.97, 0.98, 0.97, 0.98, 0.97, 0.97] |
 
+## 3TR7
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| 3TR7 | 20 | subjects | success | [0.5, 0.52, 0.5, 0.52, 0.39, 0.43, 0.39, 0.43, 0.31] |
+| 3TR7 | 40 | subjects | failure | [0.76, 0.68, 0.76, 0.68, 0.72, 0.59, 0.72, 0.59, 0.66] |
+| 3TR7 | 108 | subjects | success | [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] |
+
 ## C88N
 
 | Team | Number of subjects | Test status | Correlation values |
