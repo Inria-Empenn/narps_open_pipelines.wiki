@@ -30,6 +30,7 @@ The *status* column tells whether the work on the pipeline is :
 | 4TQ6 | :orange_circle: | FSL | Yes | [164](https://github.com/Inria-Empenn/narps_open_pipelines/issues/164), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [191](https://github.com/Inria-Empenn/narps_open_pipelines/pull/191),  | No | :star::star::star::black_small_square:<br /> |
 | 50GV | :orange_circle: | FSL | Yes | [195](https://github.com/Inria-Empenn/narps_open_pipelines/issues/195),  |  | No | :star::star::star::black_small_square:<br />Uses custom software (Denoiser) |
 | B5I6 | :orange_circle: | FSL | Yes | [95](https://github.com/Inria-Empenn/narps_open_pipelines/issues/95),  | [190](https://github.com/Inria-Empenn/narps_open_pipelines/pull/190), [102](https://github.com/Inria-Empenn/narps_open_pipelines/pull/102),  | No | :star::star::star::black_small_square:<br /> |
+| O21U | :orange_circle: | FSL | Yes | [196](https://github.com/Inria-Empenn/narps_open_pipelines/issues/196),  |  | No | :star::star::star::black_small_square:<br /> |
 | O6R6 | :orange_circle: | FSL | Yes | [97](https://github.com/Inria-Empenn/narps_open_pipelines/issues/97),  | [192](https://github.com/Inria-Empenn/narps_open_pipelines/pull/192),  | No | :star::star::star::black_small_square:<br /> |
 | T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76),  |  | No | :star::star::star::black_small_square:<br /> |
 | X19V | :orange_circle: | FSL | Yes | [178](https://github.com/Inria-Empenn/narps_open_pipelines/issues/178), [152](https://github.com/Inria-Empenn/narps_open_pipelines/issues/152),  |  | No | :star::star::star::black_small_square:<br /> |
@@ -67,7 +68,6 @@ The *status* column tells whether the work on the pipeline is :
 | P5F3 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | Q58J | :red_circle: | FSL | No |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/amrka/NARPS_Q58J |
 | XU70 | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Uses custom software : FSL + 4drealign |
-| O21U | :red_circle: | FSL | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | B23O | :red_circle: | FSL | Yes  |  |  | No | :star::star::star::black_small_square:<br /> |
 | 0C7Q | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | I07H | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
