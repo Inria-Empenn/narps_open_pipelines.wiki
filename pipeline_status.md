@@ -34,6 +34,7 @@ The *status* column tells whether the work on the pipeline is :
 | O6R6 | :orange_circle: | FSL | Yes | [97](https://github.com/Inria-Empenn/narps_open_pipelines/issues/97),  | [192](https://github.com/Inria-Empenn/narps_open_pipelines/pull/192),  | No | :star::star::star::black_small_square:<br /> |
 | T54A | :orange_circle: | FSL | Yes | [76](https://github.com/Inria-Empenn/narps_open_pipelines/issues/76),  |  | No | :star::star::star::black_small_square:<br /> |
 | X19V | :orange_circle: | FSL | Yes | [178](https://github.com/Inria-Empenn/narps_open_pipelines/issues/178), [152](https://github.com/Inria-Empenn/narps_open_pipelines/issues/152),  |  | No | :star::star::star::black_small_square:<br /> |
+| B23O | :orange_circle: | FSL | Yes  | [197](https://github.com/Inria-Empenn/narps_open_pipelines/issues/197),  |  | No | :star::star::star::black_small_square:<br /> |
 | X1Z4 | :orange_circle: | FSL, HCP Workbench | No | [147](https://github.com/Inria-Empenn/narps_open_pipelines/issues/147),  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : FSL + fmriprep + ciftify + HCP workbench + Freesurfer + ANTs |
 | 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  | [180](https://github.com/Inria-Empenn/narps_open_pipelines/pull/180), [55](https://github.com/Inria-Empenn/narps_open_pipelines/pull/55),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 0I4U | :orange_circle: | SPM | No | [165](https://github.com/Inria-Empenn/narps_open_pipelines/issues/165), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
@@ -68,7 +69,6 @@ The *status* column tells whether the work on the pipeline is :
 | P5F3 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | Q58J | :red_circle: | FSL | No |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/amrka/NARPS_Q58J |
 | XU70 | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Uses custom software : FSL + 4drealign |
-| B23O | :red_circle: | FSL | Yes  |  |  | No | :star::star::star::black_small_square:<br /> |
 | 0C7Q | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | I07H | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R7D1 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/IMTAltiStudiLucca/NARPS_R7D1 |
