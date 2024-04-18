@@ -58,6 +58,7 @@ The *status* column tells whether the work on the pipeline is :
 | 16IN | :orange_circle: | matlab; SPM; Microsoft R Open; TExPosition; neuroim | Yes | [143](https://github.com/Inria-Empenn/narps_open_pipelines/issues/143),  |  | Yes | :star::star::black_small_square::black_small_square:<br />Multiple software dependencies : matlab + SPM + FSL + R + TExPosition + neuroim. Link to shared analysis code : https://github.com/jennyrieck/NARPS |
 | 9U7M | :orange_circle: | nistats | No | [172](https://github.com/Inria-Empenn/narps_open_pipelines/issues/172),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 0JO0 | :orange_circle: | nistats | Yes | [172](https://github.com/Inria-Empenn/narps_open_pipelines/issues/172),  |  | No | :star::star::star::black_small_square:<br /> |
+| SM54 | :orange_circle: | nistats | Yes | [201](https://github.com/Inria-Empenn/narps_open_pipelines/issues/201),  |  | No | :star::star::star::black_small_square:<br /> |
 | 1K0E | :orange_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 | [144](https://github.com/Inria-Empenn/narps_open_pipelines/issues/144),  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | E6R3 | :red_circle: | AFNI, other | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
@@ -82,5 +83,4 @@ The *status* column tells whether the work on the pipeline is :
 | L3V8 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
-| SM54 | :red_circle: | nistats | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 
