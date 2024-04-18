@@ -22,6 +22,7 @@ The *status* column tells whether the work on the pipeline is :
 | 27SS | :orange_circle: | AFNI | No | [156](https://github.com/Inria-Empenn/narps_open_pipelines/issues/156),  | [173](https://github.com/Inria-Empenn/narps_open_pipelines/pull/173),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 6VV2 | :orange_circle: | AFNI | No  | [126](https://github.com/Inria-Empenn/narps_open_pipelines/issues/126), [36](https://github.com/Inria-Empenn/narps_open_pipelines/issues/36),  | [37](https://github.com/Inria-Empenn/narps_open_pipelines/pull/37),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 80GC | :orange_circle: | AFNI | Yes | [169](https://github.com/Inria-Empenn/narps_open_pipelines/issues/169),  | [185](https://github.com/Inria-Empenn/narps_open_pipelines/pull/185), [174](https://github.com/Inria-Empenn/narps_open_pipelines/pull/174),  | No | :star::star::star::black_small_square:<br /> |
+| O03M | :orange_circle: | AFNI | Yes | [199](https://github.com/Inria-Empenn/narps_open_pipelines/issues/199),  |  | No | :star::star::star::black_small_square:<br /> |
 | UI76 | :orange_circle: | AFNI | Yes | [198](https://github.com/Inria-Empenn/narps_open_pipelines/issues/198),  |  | No | :star::star::star::black_small_square:<br /> |
 | 08MQ | :orange_circle: | FSL | No | [135](https://github.com/Inria-Empenn/narps_open_pipelines/issues/135), [120](https://github.com/Inria-Empenn/narps_open_pipelines/issues/120),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  | No | :star::star::black_small_square::black_small_square:<br /> |
@@ -59,7 +60,6 @@ The *status* column tells whether the work on the pipeline is :
 | 1K0E | :orange_circle: | nistats, FSL, HCP Workbench | No, but we did use fmriprep 1.1.8 | [144](https://github.com/Inria-Empenn/narps_open_pipelines/issues/144),  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | I9D6 | :red_circle: | AFNI | No, we used AFNI's afni_proc.py tool (in conjunction with other AFNI software and FreeSurfer) to carry out the pre-processing and analysis (mostly) in the same analysis run for each subject. |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | K9P0 | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
-| O03M | :red_circle: | AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br /> |
 | E6R3 | :red_circle: | AFNI, other | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 3PQ2 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 9Q6R | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
