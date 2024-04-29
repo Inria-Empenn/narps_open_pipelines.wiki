@@ -45,6 +45,13 @@
 | L7J7 | 40 | failure | [0.79, 0.73, 0.79, 0.73, 0.78, 0.67, 0.78, 0.67, 0.72] |
 | L7J7 | 108 | success | [0.93, 0.94, 0.93, 0.94, 0.94, 0.93, 0.94, 0.93, 0.95] |
 
+## O21U
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| O21U | 104 | failure | [0.79, 0.91, 0.79, 0.91, 0.92, 0.85, 0.92, 0.85, -0.07] |
+| O21U | 108 | failure | [0.78, 0.91, 0.78, 0.91, 0.92, 0.84, 0.92, 0.84, 0.01] |
+
 ## Q6O0
 
 | Team | Number of subjects | Test status | Correlation values |
