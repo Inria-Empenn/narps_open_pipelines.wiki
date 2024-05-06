@@ -52,6 +52,12 @@
 | O21U | 104 | failure | [0.79, 0.91, 0.79, 0.91, 0.92, 0.85, 0.92, 0.85, -0.07] |
 | O21U | 108 | failure | [0.78, 0.91, 0.78, 0.91, 0.92, 0.84, 0.92, 0.84, 0.01] |
 
+## O6R6
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| O6R6 | 108 | failure | [0.81, 0.50, 0.81, 0.50, 0.79, 0.72, 0.57, 0.46, 0.09] |
+
 ## Q6O0
 
 | Team | Number of subjects | Test status | Correlation values |
