@@ -30,6 +30,7 @@ The *status* column tells whether the work on the pipeline is :
 | 08MQ | :orange_circle: | FSL | No | [135](https://github.com/Inria-Empenn/narps_open_pipelines/issues/135), [120](https://github.com/Inria-Empenn/narps_open_pipelines/issues/120),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 1KB2 | :orange_circle: | FSL | No | [61](https://github.com/Inria-Empenn/narps_open_pipelines/issues/61), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [62](https://github.com/Inria-Empenn/narps_open_pipelines/pull/62),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 43FJ | :orange_circle: | FSL | No | [172](https://github.com/Inria-Empenn/narps_open_pipelines/issues/172), [71](https://github.com/Inria-Empenn/narps_open_pipelines/issues/71), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [94](https://github.com/Inria-Empenn/narps_open_pipelines/pull/94),  | No | :star::star::black_small_square::black_small_square:<br /> |
+| XU70 | :orange_circle: | FSL | No | [208](https://github.com/Inria-Empenn/narps_open_pipelines/issues/208),  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Uses custom software : FSL + 4drealign |
 | 51PW | :orange_circle: | FSL | Yas | [133](https://github.com/Inria-Empenn/narps_open_pipelines/issues/133),  |  | No | :star::star::star::black_small_square:<br /> |
 | 4SZ2 | :orange_circle: | FSL | Yes | [96](https://github.com/Inria-Empenn/narps_open_pipelines/issues/96),  | [193](https://github.com/Inria-Empenn/narps_open_pipelines/pull/193), [99](https://github.com/Inria-Empenn/narps_open_pipelines/pull/99),  | No | :star::star::star::black_small_square:<br /> |
 | 4TQ6 | :orange_circle: | FSL | Yes | [164](https://github.com/Inria-Empenn/narps_open_pipelines/issues/164), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  | [204](https://github.com/Inria-Empenn/narps_open_pipelines/pull/204),  | No | :star::star::star::black_small_square:<br /> |
@@ -70,7 +71,6 @@ The *status* column tells whether the work on the pipeline is :
 | L9G5 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | P5F3 | :red_circle: | FSL | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | Q58J | :red_circle: | FSL | No |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/amrka/NARPS_Q58J |
-| XU70 | :red_circle: | FSL | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Uses custom software : FSL + 4drealign |
 | 0C7Q | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R7D1 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::star::black_small_square:<br />Link to shared analysis code : https://github.com/IMTAltiStudiLucca/NARPS_R7D1 |
 | X1Y5 | :red_circle: | FSL, AFNI | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
