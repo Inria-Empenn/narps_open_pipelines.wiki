@@ -48,6 +48,7 @@ The *status* column tells whether the work on the pipeline is :
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 98BT | :orange_circle: | SPM | No | [118](https://github.com/Inria-Empenn/narps_open_pipelines/issues/118),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | L1A8 | :orange_circle: | SPM | No | [172](https://github.com/Inria-Empenn/narps_open_pipelines/issues/172), [146](https://github.com/Inria-Empenn/narps_open_pipelines/issues/146),  |  | Yes | :star::star::black_small_square::black_small_square:<br /> |
+| L3V8 | :orange_circle: | SPM | No | [210](https://github.com/Inria-Empenn/narps_open_pipelines/issues/210),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R5K7 | :orange_circle: | SPM | No | [168](https://github.com/Inria-Empenn/narps_open_pipelines/issues/168),  | [170](https://github.com/Inria-Empenn/narps_open_pipelines/pull/170),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | V55J | :orange_circle: | SPM | No | [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
@@ -80,7 +81,6 @@ The *status* column tells whether the work on the pipeline is :
 | 0H5E | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 6FH5 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 94GU | :red_circle: | SPM | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : SPM + ART + TAPAS + Matlab. |
-| L3V8 | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 
