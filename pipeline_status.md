@@ -43,6 +43,7 @@ The *status* column tells whether the work on the pipeline is :
 | I07H | :orange_circle: | FSL, AFNI | Yes | [206](https://github.com/Inria-Empenn/narps_open_pipelines/issues/206),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | X1Z4 | :orange_circle: | FSL, HCP Workbench | No | [147](https://github.com/Inria-Empenn/narps_open_pipelines/issues/147),  |  | Yes | :star::black_small_square::black_small_square::black_small_square:<br />Multiple software dependencies : FSL + fmriprep + ciftify + HCP workbench + Freesurfer + ANTs |
 | 0ED6 | :orange_circle: | SPM | No | [51](https://github.com/Inria-Empenn/narps_open_pipelines/issues/51),  | [180](https://github.com/Inria-Empenn/narps_open_pipelines/pull/180),  | No | :star::star::black_small_square::black_small_square:<br /> |
+| 0H5E | :orange_circle: | SPM | No | [223](https://github.com/Inria-Empenn/narps_open_pipelines/issues/223),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 0I4U | :orange_circle: | SPM | No | [165](https://github.com/Inria-Empenn/narps_open_pipelines/issues/165), [53](https://github.com/Inria-Empenn/narps_open_pipelines/issues/53),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 1P0Y | :orange_circle: | SPM | No | [222](https://github.com/Inria-Empenn/narps_open_pipelines/issues/222), [172](https://github.com/Inria-Empenn/narps_open_pipelines/issues/172),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 3C6G | :orange_circle: | SPM | No | [105](https://github.com/Inria-Empenn/narps_open_pipelines/issues/105),  | [106](https://github.com/Inria-Empenn/narps_open_pipelines/pull/106),  | No | :star::star::black_small_square::black_small_square:<br /> |
@@ -80,7 +81,6 @@ The *status* column tells whether the work on the pipeline is :
 | R42Q | :red_circle: | FSL, SPM, AFNI, nistats | No |  |  | No | :star::star::black_small_square::black_small_square:<br />Uses fMRIflows, a custom software based on NiPype. Code available here : https://github.com/ilkayisik/narps_R42Q |
 | AO86 | :red_circle: | FSL, nistats | Yes |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 2T7P | :red_circle: | Other | No |  |  | No | :star::star::black_small_square::black_small_square:<br />Link to shared analysis code : https://osf.io/3b57r |
-| 0H5E | :red_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 46CD | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 | IZ20 | :red_circle: | SPM, AFNI | No |  |  | No | :star::black_small_square::black_small_square::black_small_square:<br /> |
 
