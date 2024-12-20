@@ -54,7 +54,7 @@ The *status* column tells whether the work on the pipeline is :
 | L3V8 | :orange_circle: | SPM | No | [210](https://github.com/Inria-Empenn/narps_open_pipelines/issues/210),  | [213](https://github.com/Inria-Empenn/narps_open_pipelines/pull/213),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | R5K7 | :orange_circle: | SPM | No | [168](https://github.com/Inria-Empenn/narps_open_pipelines/issues/168),  | [170](https://github.com/Inria-Empenn/narps_open_pipelines/pull/170),  | No | :star::star::black_small_square::black_small_square:<br /> |
 | UK24 | :orange_circle: | SPM | No | [60](https://github.com/Inria-Empenn/narps_open_pipelines/issues/60),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
-| V55J | :orange_circle: | SPM | No |  |  | No | :star::star::black_small_square::black_small_square:<br /> |
+| V55J | :orange_circle: | SPM | No | [233](https://github.com/Inria-Empenn/narps_open_pipelines/issues/233),  |  | No | :star::star::black_small_square::black_small_square:<br /> |
 | 2T6S | :orange_circle: | SPM | Yes | [42](https://github.com/Inria-Empenn/narps_open_pipelines/issues/42),  | [211](https://github.com/Inria-Empenn/narps_open_pipelines/pull/211),  | No | :star::star::star::black_small_square:<br /> |
 | 5G9K | :orange_circle: | SPM | Yes | [145](https://github.com/Inria-Empenn/narps_open_pipelines/issues/145),  |  | Yes | :star::star::star::black_small_square:<br /> |
 | 9T8E | :orange_circle: | SPM | Yes | [49](https://github.com/Inria-Empenn/narps_open_pipelines/issues/49),  | [187](https://github.com/Inria-Empenn/narps_open_pipelines/pull/187),  | No | :star::star::star::black_small_square:<br /> |
