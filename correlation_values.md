@@ -100,6 +100,12 @@ Tested with 102 subject (6 subject excluded by the team)
 | U26C | 80 subjects | success | [0.95, 0.96, 0.95, 0.96, 0.96, 0.91, 0.96, 0.91, 0.94] |
 | U26C | 108 subjects | success | [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] |
 
+## V55J
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| V55J | 108 subjects | failure | [0.90, 0.84, 0.90, 0.84, 0.91, 0.82, 0.91, 0.82, -0.86] |
+
 ## X19V
 
 | Team | Number of subjects | Test status | Correlation values |
