@@ -11,7 +11,7 @@
 
 | Team | Number of subjects | Test status | Correlation values |
 | -------- | ------- | ------- | ------- |
-| 08MQ | 99* | failure | [0.81, 0.88, 0.81, 0.88, 0.94, 0.71, 0.94, 0.71, -0.88] |
+| 0H5E | 99* | failure | [0.81, 0.88, 0.81, 0.88, 0.94, 0.71, 0.94, 0.71, -0.88] |
 
 *Along with the 8 subjects (100, 030, 088, 116, 025, 043, 094, 113) originally excluded by team 0H5E, subject 119 was excluded due to a registration issue during preprocessing.
 
