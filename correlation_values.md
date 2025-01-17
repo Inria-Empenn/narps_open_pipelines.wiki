@@ -33,6 +33,13 @@
 | 3TR7 | 40 | failure | [0.76, 0.68, 0.76, 0.68, 0.72, 0.59, 0.72, 0.59, 0.66] |
 | 3TR7 | 108 | success | [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0] |
 
+## 98BT
+
+| Team | Number of subjects | Test status | Correlation values |
+| -------- | ------- | ------- | ------- |
+| 98BT | 100 | failure | [0.84, 0.89, 0.84, 0.89, 0.90, 0.84, 0.90, 0.84, -0.05] |
+
+
 ## 9T8E
 
 | Team | Number of subjects | Test status | Correlation values |
